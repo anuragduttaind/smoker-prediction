@@ -5,6 +5,7 @@ Predict whether an insurance customer is a smoker with logistic regression. The 
 <p align="center">
   <img src="images/roc-curve.png" alt="ROC curve of the logistic regression model" width="600">
 </p>
+
 ## Overview
 
 The data is a medical insurance dataset with 1,338 customers and 7 columns: age, sex, BMI, number of children, smoker, region and insurance charges. There are no missing values. The target is `smoker` (274 smokers, 1,064 non-smokers). The project builds a scikit-learn pipeline with scaling, one-hot encoding and logistic regression, then studies how the decision threshold changes precision and recall.
@@ -48,6 +49,7 @@ Limitation: the `charges` column is an input feature, and smokers pay much highe
 <p align="center">
   <img src="images/confusion-matrix.png" alt="Confusion matrix" width="600">
 </p>
+
 ## Project structure
 
 ```
@@ -59,7 +61,6 @@ Limitation: the `charges` column is an input feature, and smokers pay much highe
 │   └── roc-curve.png
 ├── notebooks/
 │   └── insurance-smoker-prediction.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
